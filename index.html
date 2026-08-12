@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - azquiely</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-content">
+      <h1>azquiely</h1>
+      <nav>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sección Hero / Perfil -->
+    <section id="hero" class="container">
+      <div class="perfil">
+        <img id="avatar" src="" alt="Avatar de azquiely" />
+        <div class="info">
+          <h2 id="nombre-usuario">azquiely</h2>
+          <p id="bio" class="bio">Desarrollador web apasionado por la tecnologia.</p>
+          <div class="estadisticas">
+            <span><strong id="repos">0</strong> repositorios</span>
+            <span><strong id="seguidores">0</strong> seguidores</span>
+            <span><strong id="siguiendo">0</strong> siguiendo</span>
+          </div>
+          <a id="btn-github" href="#" target="_blank" class="btn">Ver perfil en GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Proyectos -->
+    <section id="proyectos" class="container">
+      <h2>Proyectos</h2>
+      <div id="lista-proyectos" class="grid-proyectos">
+        <!-- Los proyectos se cargarán dinámicamente desde la API -->
+        <p class="cargando">Cargando proyectos...</p>
+      </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="container">
+      <h2>Contacto</h2>
+      <p>Puedes escribirme a traves de GitHub:</p>
+      <a href="https://github.com/azquiely" target="_blank" class="btn">GitHub</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> azquiely - Desarrollador web</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

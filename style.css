@@ -1,0 +1,239 @@
+div {
+    border: 1px solid red;
+}
+
+p {
+    color: blue;
+    font-size: 20px;
+    border: 1px solid peru;
+}   
+
+span {
+    border: 1px solid black;
+}
+
+/* Reset y base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0d1117;
+  color: #e6edf3;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+header {
+  background-color: #161b22;
+  border-bottom: 1px solid #30363d;
+  padding: 16px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #f0f6fc;
+}
+
+nav a {
+  color: #8b949e;
+  text-decoration: none;
+  margin-left: 24px;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #58a6ff;
+}
+
+/* Hero / Perfil */
+#hero {
+  padding: 48px 0 32px;
+}
+
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  background-color: #161b22;
+  padding: 32px;
+  border-radius: 12px;
+  border: 1px solid #30363d;
+}
+
+#avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #30363d;
+  object-fit: cover;
+}
+
+.info h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.bio {
+  color: #8b949e;
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+}
+
+.estadisticas {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.estadisticas span {
+  background-color: #0d1117;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid #30363d;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #238636;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #2ea043;
+}
+
+/* Proyectos */
+#proyectos {
+  padding: 40px 0;
+}
+
+#proyectos h2 {
+  font-size: 2rem;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #30363d;
+  padding-bottom: 8px;
+}
+
+.grid-proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.tarjeta-proyecto {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 20px;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.tarjeta-proyecto:hover {
+  border-color: #58a6ff;
+  transform: translateY(-4px);
+}
+
+.tarjeta-proyecto h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #58a6ff;
+}
+
+.tarjeta-proyecto p {
+  color: #8b949e;
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.tarjeta-proyecto .fecha {
+  font-size: 0.8rem;
+  color: #484f58;
+}
+
+.cargando {
+  color: #8b949e;
+  font-style: italic;
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+/* Contacto */
+#contacto {
+  padding: 40px 0 60px;
+}
+
+#contacto h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+#contacto p {
+  margin-bottom: 16px;
+  color: #8b949e;
+}
+
+/* Footer */
+footer {
+  background-color: #161b22;
+  border-top: 1px solid #30363d;
+  padding: 24px 0;
+  text-align: center;
+  color: #8b949e;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .perfil {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+  }
+
+  .estadisticas {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .header-content {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav a {
+    margin: 0 12px;
+  }
+
+  #avatar {
+    width: 120px;
+    height: 120px;
+  }
+}
